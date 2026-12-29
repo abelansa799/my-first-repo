@@ -1,2 +1,2 @@
 # My First Repository
-This line was changed on main.
+This line combines the changes from main and the feature branch.
